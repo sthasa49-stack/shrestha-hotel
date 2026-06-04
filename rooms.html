@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rooms — Shrestha Hotel Bandipur</title>
+<meta name="description" content="Comfortable rooms with Himalayan views and private balconies at Shrestha Hotel, Bandipur Nepal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<style>
+.rooms-hero{padding-top:8rem;background:var(--forest);text-align:center;padding-bottom:4rem}
+.rooms-hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.5rem,6vw,4rem);font-weight:300;color:#fff;margin-top:0.75rem}
+.rooms-hero h1 em{font-style:italic;color:var(--gold-light)}
+.room-full{padding:5rem 0;border-bottom:1px solid var(--border)}
+.room-full:last-child{border-bottom:none}
+.room-full-inner{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.room-full-inner.reverse{direction:rtl}
+.room-full-inner.reverse > *{direction:ltr}
+.room-gallery{display:grid;grid-template-columns:1fr 1fr;gap:0.75rem}
+.room-gallery-main{grid-column:span 2;height:280px;overflow:hidden}
+.room-gallery-main img,.room-gallery-thumb img{width:100%;height:100%;object-fit:cover;transition:transform 0.5s}
+.room-gallery-main:hover img,.room-gallery-thumb:hover img{transform:scale(1.04)}
+.room-gallery-thumb{height:170px;overflow:hidden}
+.room-tag2{display:inline-block;background:var(--gold);color:#fff;font-size:0.6rem;letter-spacing:0.15em;text-transform:uppercase;padding:4px 12px;font-weight:600;margin-bottom:1rem}
+.room-full-name{font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:400;color:var(--forest);margin-bottom:1rem}
+.room-full-feats{display:grid;grid-template-columns:1fr 1fr;gap:0.6rem;margin:1.25rem 0}
+.room-full-feat{display:flex;align-items:center;gap:0.6rem;font-size:0.78rem;color:var(--stone);background:var(--cream);padding:0.5rem 0.75rem}
+.room-full-desc{font-size:0.88rem;color:var(--stone);line-height:1.9;font-weight:300;margin:1.25rem 0}
+.price-block{display:flex;align-items:baseline;gap:0.5rem;margin:1.5rem 0}
+.price-from{font-size:0.7rem;color:var(--stone);text-transform:uppercase;letter-spacing:0.1em}
+.price-big{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:600;color:var(--forest)}
+.price-night{font-size:0.72rem;color:var(--stone)}
+.policies{background:var(--cream);padding:5rem 0}
+.policies-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem}
+.policy-card{background:var(--warm-white);padding:1.75rem;border-top:3px solid var(--gold)}
+.policy-icon{font-size:1.5rem;margin-bottom:0.75rem}
+.policy-title{font-size:0.82rem;font-weight:600;color:var(--forest);margin-bottom:0.5rem}
+.policy-text{font-size:0.78rem;color:var(--stone);line-height:1.75;font-weight:300}
+</style>
+</head><body>
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo" style="display:flex;flex-direction:column">
+      <div class="nav-logo-main">Shrestha Hotel</div>
+      <div class="nav-logo-sub">& Restaurant · Bandipur</div>
+    </a>
+    <div class="nav-links">
+      <a href="rooms.html">Rooms</a>
+      <a href="dining.html">Dining</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="nav-book btn">Book Now</a>
+    </div>
+  </div>
+</nav>
+<div class="rooms-hero">
+  <span class="tag" style="color:var(--gold-light)">Accommodation</span>
+  <h1>Our <em>Rooms</em></h1>
+  <p style="font-size:0.9rem;color:rgba(255,255,255,0.55);margin-top:1rem;font-weight:300">11 comfortable rooms — all with private bathroom, premium bedding and mountain or town views</p>
+</div>
+
+<div style="background:var(--warm-white);padding:5rem 0">
+<div class="container">
+
+<div class="room-full">
+<div class="room-full-inner">
+  <div class="room-gallery">
+    <div class="room-gallery-main"><img class="toned" src="https://images.trvl-media.com/lodging/24000000/23170000/23164900/23164852/08628dcd.jpg?impolicy=resizecrop&rw=1200&ra=fit" alt="Standard comfort room"></div>
+    <div class="room-gallery-thumb"><img class="toned-warm" src="https://images.trvl-media.com/lodging/24000000/23170000/23164900/23164852/977a4770.jpg?impolicy=resizecrop&rw=1200&ra=fit" alt="Room bathroom"></div>
+    <div class="room-gallery-thumb"><img class="toned" src="https://images.trvl-media.com/lodging/24000000/23170000/23164900/23164852/08628dcd.jpg?impolicy=resizecrop&rw=1200&ra=fit" alt="Room detail"></div>
+  </div>
+  <div>
+    <span class="room-tag2">Standard</span>
+    <div class="room-full-name">Comfort Room</div>
+    <div class="divider"></div>
+    <div class="room-full-feats">
+      <div class="room-full-feat">👤 2 Guests</div>
+      <div class="room-full-feat">🚿 Hot Shower</div>
+      <div class="room-full-feat">📶 Free WiFi</div>
+      <div class="room-full-feat">📺 Flat-screen TV</div>
+      <div class="room-full-feat">🛏️ Premium Bedding</div>
+      <div class="room-full-feat">🧴 Free Toiletries</div>
+    </div>
+    <div class="room-full-desc">A warm, well-appointed room ideal for solo travellers or couples. Features premium bedding, a flat-screen TV, ample storage and a private ensuite bathroom with 24/7 hot shower. Complimentary breakfast is included with every night's stay.</div>
+    <div class="price-block"><span class="price-from">From</span><span class="price-big">NPR 2,500</span><span class="price-night">/ night incl. breakfast</span></div>
+    <a href="contact.html" class="btn btn-primary">Book This Room</a>
+  </div>
+</div></div>
+
+<div class="room-full">
+<div class="room-full-inner reverse">
+  <div class="room-gallery">
+    <div class="room-gallery-main"><img class="toned-warm" src="https://images.trvl-media.com/lodging/24000000/23170000/23164900/23164852/498e8d79.jpg?impolicy=resizecrop&rw=1200&ra=fit" alt="Twin room with balcony"></div>
+    <div class="room-gallery-thumb"><img class="toned" src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600&q=85" alt="Balcony mountain view"></div>
+    <div class="room-gallery-thumb"><img class="toned-warm" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=85" alt="Mountain panorama"></div>
+  </div>
+  <div>
+    <span class="room-tag2" style="background:var(--forest)">Most Popular</span>
+    <div class="room-full-name">Twin Room with Balcony</div>
+    <div class="divider"></div>
+    <div class="room-full-feats">
+      <div class="room-full-feat">👤 2 Guests</div>
+      <div class="room-full-feat">🏔️ Mountain View</div>
+      <div class="room-full-feat">🌿 Private Balcony</div>
+      <div class="room-full-feat">🚿 Hot Shower</div>
+      <div class="room-full-feat">📶 Free WiFi</div>
+      <div class="room-full-feat">📺 Flat-screen TV</div>
+    </div>
+    <div class="room-full-desc">Our most-loved room. Two premium single beds, a private balcony overlooking the misty Himalayan valleys and Newari rooftops. Wake to a breathtaking mountain sunrise — this is the room our guests return for. Breakfast included.</div>
+    <div class="price-block"><span class="price-from">From</span><span class="price-big">NPR 3,500</span><span class="price-night">/ night incl. breakfast</span></div>
+    <a href="contact.html" class="btn btn-primary">Book This Room</a>
+  </div>
+</div></div>
+
+<div class="room-full">
+<div class="room-full-inner">
+  <div class="room-gallery">
+    <div class="room-gallery-main"><img class="toned" src="https://images.trvl-media.com/lodging/24000000/23170000/23164900/23164852/9e8897f7.jpg?impolicy=resizecrop&rw=1200&ra=fit" alt="Family suite Bandipur"></div>
+    <div class="room-gallery-thumb"><img class="toned-warm" src="https://images.trvl-media.com/lodging/24000000/23170000/23164900/23164852/977a4770.jpg?impolicy=resizecrop&rw=1200&ra=fit" alt="Family room detail"></div>
+    <div class="room-gallery-thumb"><img class="toned" src="https://images.trvl-media.com/lodging/24000000/23170000/23164900/23164852/daade806.jpg?impolicy=resizecrop&rw=1200&ra=fit" alt="Valley view terrace"></div>
+  </div>
+  <div>
+    <span class="room-tag2">Family</span>
+    <div class="room-full-name">Family Suite</div>
+    <div class="divider"></div>
+    <div class="room-full-feats">
+      <div class="room-full-feat">👨‍👩‍👧 Up to 4 Guests</div>
+      <div class="room-full-feat">🏔️ Panoramic View</div>
+      <div class="room-full-feat">🌿 Private Balcony</div>
+      <div class="room-full-feat">🛋️ Sofa Set</div>
+      <div class="room-full-feat">📶 Free WiFi</div>
+      <div class="room-full-feat">🍳 Breakfast Incl.</div>
+    </div>
+    <div class="room-full-desc">Spacious and well-suited for families travelling together. Features multiple beds, a comfortable sofa set, carpeted floor, a private balcony with panoramic valley and mountain views. Ideal for families or small groups. Complimentary breakfast for all guests.</div>
+    <div class="price-block"><span class="price-from">From</span><span class="price-big">NPR 5,500</span><span class="price-night">/ night incl. breakfast</span></div>
+    <a href="contact.html" class="btn btn-primary">Book This Room</a>
+  </div>
+</div></div>
+
+</div>
+</div>
+
+<div class="policies"><div class="container">
+  <div style="text-align:center"><span class="tag">Good to Know</span><h2 class="section-title" style="margin-top:0.75rem">Hotel <em>Policies</em></h2></div>
+  <div class="policies-grid">
+    <div class="policy-card"><div class="policy-icon">🕐</div><div class="policy-title">Check-in & Check-out</div><div class="policy-text">Check-in: 12:30 PM – 3:30 PM<br>Check-out: 12:00 noon<br>Front desk open: 6:00 AM – 9:00 PM</div></div>
+    <div class="policy-card"><div class="policy-icon">💳</div><div class="policy-title">Payment</div><div class="policy-text">Cash (Nepali Rupees) accepted. No credit/debit card facility. Please carry sufficient local currency.</div></div>
+    <div class="policy-card"><div class="policy-icon">🍳</div><div class="policy-title">Breakfast</div><div class="policy-text">Complimentary Nepali breakfast included with all rooms. Served daily 7:30 – 8:00 AM in the restaurant.</div></div>
+    <div class="policy-card"><div class="policy-icon">🚭</div><div class="policy-title">Smoking</div><div class="policy-text">Non-smoking property. Smoking is not permitted in rooms or indoor areas.</div></div>
+    <div class="policy-card"><div class="policy-icon">🐾</div><div class="policy-title">Pets</div><div class="policy-text">Pets are not permitted at the property at this time.</div></div>
+    <div class="policy-card"><div class="policy-icon">👶</div><div class="policy-title">Children</div><div class="policy-text">Children of all ages are welcome. Please mention child ages when booking so we can arrange suitable bedding.</div></div>
+  </div>
+</div></div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <div class="nav-logo-main" style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:#fff">Shrestha Hotel</div>
+        <div class="nav-logo-sub" style="font-size:0.55rem;color:rgba(255,255,255,0.3);letter-spacing:0.2em;margin-top:4px;text-transform:uppercase">& Restaurant · Bandipur, Nepal</div>
+        <p style="font-size:0.78rem;color:rgba(255,255,255,0.4);line-height:1.8;margin-top:1.25rem;font-weight:300">A family-run hotel in the heart of Bandipur's Newari heritage town. Welcoming guests with warmth for over two decades.</p>
+      </div>
+      <div>
+        <div class="footer-heading">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="dining.html">Dining</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact & Book</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Contact</div>
+        <div class="footer-contact-item">📍 Tindhara Road, Bandipur, Tanahun, Nepal</div>
+        <div class="footer-contact-item">📞 +977 65 520135</div>
+        <div class="footer-contact-item">🌐 shresthahotel.com.np</div>
+        <div class="footer-contact-item">📘 Shrestha Hotel Bandipur</div>
+      </div>
+      <div>
+        <div class="footer-heading">Hotel Info</div>
+        <ul class="footer-links">
+          <li><a href="#">Check-in: 12:30 PM</a></li>
+          <li><a href="#">Check-out: 12:00 noon</a></li>
+          <li><a href="#">Front desk: 6AM – 9PM</a></li>
+          <li><a href="#">Free Breakfast Included</a></li>
+          <li><a href="#">Non-smoking Property</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 Shrestha Hotel & Restaurant, Bandipur. All rights reserved.</div>
+      <div class="footer-tagline">Stay. Relax. Explore Bandipur.</div>
+    </div>
+  </div>
+</footer>
+<script>
+const nav=document.getElementById('navbar');
+window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',window.scrollY>60));
+</script>
+</body></html>

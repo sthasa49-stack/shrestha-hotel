@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery — Shrestha Hotel Bandipur</title><meta name="description" content="Photos of Shrestha Hotel Bandipur — rooms, views, restaurant and Newari heritage town.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<style>
+.gallery-hero{padding-top:8rem;padding-bottom:4rem;background:var(--forest);text-align:center}
+.gallery-hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.5rem,6vw,4rem);font-weight:300;color:#fff;margin-top:0.75rem}
+.gallery-hero h1 em{font-style:italic;color:var(--gold-light)}
+.gallery-page{padding:5rem 0}
+.gallery-filter{display:flex;gap:0.75rem;flex-wrap:wrap;margin-bottom:3rem;justify-content:center}
+.filter-btn{padding:0.5rem 1.25rem;font-size:0.72rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;border:1.5px solid var(--border);background:transparent;color:var(--stone);cursor:pointer;font-family:'Outfit',sans-serif;transition:all 0.2s}
+.filter-btn.active,.filter-btn:hover{background:var(--forest);color:#fff;border-color:var(--forest)}
+.gallery-masonry{columns:3;column-gap:1rem;gap:1rem}
+.gallery-item2{break-inside:avoid;margin-bottom:1rem;overflow:hidden;position:relative;cursor:pointer}
+.gallery-item2 img{width:100%;display:block;object-fit:cover;transition:transform 0.5s}
+.gallery-item2:hover img{transform:scale(1.05)}
+.gallery-item2-cap{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(27,58,45,0.85),transparent);padding:1rem 0.9rem 0.75rem;color:#fff;font-size:0.7rem;letter-spacing:0.08em;font-weight:500;text-transform:uppercase;transform:translateY(100%);transition:transform 0.3s}
+.gallery-item2:hover .gallery-item2-cap{transform:translateY(0)}
+</style>
+</head><body>
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo" style="display:flex;flex-direction:column">
+      <div class="nav-logo-main">Shrestha Hotel</div>
+      <div class="nav-logo-sub">& Restaurant · Bandipur</div>
+    </a>
+    <div class="nav-links">
+      <a href="rooms.html">Rooms</a>
+      <a href="dining.html">Dining</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="nav-book btn">Book Now</a>
+    </div>
+  </div>
+</nav>
+<div class="gallery-hero">
+  <span class="tag" style="color:var(--gold-light)">Photo Gallery</span>
+  <h1>Our <em>Gallery</em></h1>
+  <p style="font-size:0.9rem;color:rgba(255,255,255,0.5);margin-top:1rem;font-weight:300">Rooms, views, dining and the beauty of Bandipur</p>
+</div>
+
+<section class="gallery-page"><div class="container">
+  <div class="gallery-masonry">
+    <div class="gallery-item2"><img class="toned-warm" src="https://images.trvl-media.com/lodging/24000000/23170000/23164900/23164852/daade806.jpg?impolicy=resizecrop&rw=1200&ra=fit" alt="Hotel exterior Bandipur"><div class="gallery-item2-cap">Hotel Exterior</div></div>
+    <div class="gallery-item2"><img class="toned" src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600&q=85" alt="Himalayan panoramic view"><div class="gallery-item2-cap">Himalayan Panorama</div></div>
+    <div class="gallery-item2"><img class="toned-warm" src="https://images.trvl-media.com/lodging/24000000/23170000/23164900/23164852/08628dcd.jpg?impolicy=resizecrop&rw=1200&ra=fit" alt="Hotel room with view"><div class="gallery-item2-cap">Guest Room</div></div>
+    <div class="gallery-item2"><img class="toned" src="https://images.trvl-media.com/lodging/24000000/23170000/23164900/23164852/498e8d79.jpg?impolicy=resizecrop&rw=1200&ra=fit" alt="Twin room balcony"><div class="gallery-item2-cap">Twin Room with Balcony</div></div>
+    <div class="gallery-item2"><img class="toned-warm" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Restaurant interior"><div class="gallery-item2-cap">Restaurant & Dining</div></div>
+    <div class="gallery-item2"><img class="toned" src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800&q=80" alt="Nepali dal bhat"><div class="gallery-item2-cap">Dal Bhat</div></div>
+    <div class="gallery-item2"><img class="toned-warm" src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800&q=80" alt="Momos dumplings"><div class="gallery-item2-cap">Steamed Momos</div></div>
+    <div class="gallery-item2"><img class="toned" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=85" alt="Valley town view"><div class="gallery-item2-cap">Valley Views</div></div>
+    <div class="gallery-item2"><img class="toned-warm" src="https://images.trvl-media.com/lodging/24000000/23170000/23164900/23164852/daade806.jpg?impolicy=resizecrop&rw=1200&ra=fit" alt="Hotel terrace"><div class="gallery-item2-cap">Hotel Terrace</div></div>
+    <div class="gallery-item2"><img class="toned" src="https://images.trvl-media.com/lodging/24000000/23170000/23164900/23164852/9e8897f7.jpg?impolicy=resizecrop&rw=1200&ra=fit" alt="Family suite room"><div class="gallery-item2-cap">Family Suite</div></div>
+    <div class="gallery-item2"><img class="toned-warm" src="https://images.trvl-media.com/lodging/24000000/23170000/23164900/23164852/977a4770.jpg?impolicy=resizecrop&rw=1200&ra=fit" alt="Room interior detail"><div class="gallery-item2-cap">Room Detail</div></div>
+    <div class="gallery-item2"><img class="toned" src="https://images.unsplash.com/photo-1499678329028-101435549a4e?w=1600&q=85" alt="Bandipur town at sunset"><div class="gallery-item2-cap">Bandipur at Dusk</div></div>
+  </div>
+</div></section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <div class="nav-logo-main" style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:#fff">Shrestha Hotel</div>
+        <div class="nav-logo-sub" style="font-size:0.55rem;color:rgba(255,255,255,0.3);letter-spacing:0.2em;margin-top:4px;text-transform:uppercase">& Restaurant · Bandipur, Nepal</div>
+        <p style="font-size:0.78rem;color:rgba(255,255,255,0.4);line-height:1.8;margin-top:1.25rem;font-weight:300">A family-run hotel in the heart of Bandipur's Newari heritage town. Welcoming guests with warmth for over two decades.</p>
+      </div>
+      <div>
+        <div class="footer-heading">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="dining.html">Dining</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact & Book</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Contact</div>
+        <div class="footer-contact-item">📍 Tindhara Road, Bandipur, Tanahun, Nepal</div>
+        <div class="footer-contact-item">📞 +977 65 520135</div>
+        <div class="footer-contact-item">🌐 shresthahotel.com.np</div>
+        <div class="footer-contact-item">📘 Shrestha Hotel Bandipur</div>
+      </div>
+      <div>
+        <div class="footer-heading">Hotel Info</div>
+        <ul class="footer-links">
+          <li><a href="#">Check-in: 12:30 PM</a></li>
+          <li><a href="#">Check-out: 12:00 noon</a></li>
+          <li><a href="#">Front desk: 6AM – 9PM</a></li>
+          <li><a href="#">Free Breakfast Included</a></li>
+          <li><a href="#">Non-smoking Property</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 Shrestha Hotel & Restaurant, Bandipur. All rights reserved.</div>
+      <div class="footer-tagline">Stay. Relax. Explore Bandipur.</div>
+    </div>
+  </div>
+</footer>
+<script>
+const nav=document.getElementById('navbar');
+window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',window.scrollY>60));
+</script>
+</body></html>

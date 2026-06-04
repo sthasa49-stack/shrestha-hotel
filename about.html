@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us — Shrestha Hotel & Restaurant Bandipur</title><meta name="description" content="The story of Shrestha Hotel & Restaurant, a family-run heritage hotel in Bandipur, Nepal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<style>
+.about-hero{padding-top:8rem;padding-bottom:4rem;background:var(--forest);text-align:center}
+.about-hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.5rem,6vw,4rem);font-weight:300;color:#fff;margin-top:0.75rem}
+.about-hero h1 em{font-style:italic;color:var(--gold-light)}
+.story-sec{padding:6rem 0}
+.story-inner{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center}
+.story-imgs{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.story-img{overflow:hidden}
+.story-img img{width:100%;height:100%;object-fit:cover;transition:transform 0.5s}
+.story-img:hover img{transform:scale(1.04)}
+.values-sec{padding:5rem 0;background:var(--cream)}
+.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3.5rem}
+.value-card{padding:2rem;background:var(--warm-white);border-top:3px solid var(--gold);text-align:center}
+.value-icon{font-size:2rem;margin-bottom:1rem}
+.value-title{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:500;color:var(--forest);margin-bottom:0.75rem}
+.value-desc{font-size:0.8rem;color:var(--stone);line-height:1.8;font-weight:300}
+.team-sec{padding:6rem 0}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:3.5rem}
+.team-card{text-align:center}
+.team-img{width:120px;height:120px;border-radius:50%;overflow:hidden;margin:0 auto 1.25rem;border:3px solid var(--gold)}
+.team-img img{width:100%;height:100%;object-fit:cover}
+.team-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:500;color:var(--forest)}
+.team-role{font-size:0.7rem;color:var(--gold);text-transform:uppercase;letter-spacing:0.12em;font-weight:600;margin:0.25rem 0 0.75rem}
+.team-desc{font-size:0.78rem;color:var(--stone);line-height:1.75;font-weight:300}
+.bandipur-sec{position:relative;padding:6rem 0;overflow:hidden}
+.bandipur-bg{position:absolute;inset:0}
+.bandipur-bg img{width:100%;height:100%;object-fit:cover}
+.bandipur-bg::after{content:'';position:absolute;inset:0;background:rgba(27,58,45,0.87)}
+.bandipur-inner{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.bandipur-facts{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
+.fact{background:rgba(255,255,255,0.06);padding:1.25rem;border-left:2px solid var(--gold)}
+.fact-num{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:600;color:var(--gold-light);line-height:1}
+.fact-label{font-size:0.7rem;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:0.1em;margin-top:4px}
+</style>
+</head><body>
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo" style="display:flex;flex-direction:column">
+      <div class="nav-logo-main">Shrestha Hotel</div>
+      <div class="nav-logo-sub">& Restaurant · Bandipur</div>
+    </a>
+    <div class="nav-links">
+      <a href="rooms.html">Rooms</a>
+      <a href="dining.html">Dining</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="nav-book btn">Book Now</a>
+    </div>
+  </div>
+</nav>
+<div class="about-hero">
+  <span class="tag" style="color:var(--gold-light)">Our Story</span>
+  <h1>About <em>Shrestha Hotel</em></h1>
+  <p style="font-size:0.9rem;color:rgba(255,255,255,0.5);margin-top:1rem;font-weight:300">A family-run heritage hotel in the heart of Bandipur, Nepal — welcoming guests for over two decades</p>
+</div>
+
+<section class="story-sec"><div class="container"><div class="story-inner">
+  <div class="story-imgs">
+    <div class="story-img" style="height:280px"><img class="toned-warm" src="https://images.trvl-media.com/lodging/24000000/23170000/23164900/23164852/daade806.jpg?impolicy=resizecrop&rw=1200&ra=fit" alt="Shrestha Hotel exterior"></div>
+    <div class="story-img" style="height:280px"><img class="toned" src="https://images.unsplash.com/photo-1499678329028-101435549a4e?w=1600&q=85" alt="Bandipur town view"></div>
+    <div class="story-img" style="height:200px"><img class="toned-warm" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Hotel restaurant"></div>
+    <div class="story-img" style="height:200px"><img class="toned" src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600&q=85" alt="Mountain views Bandipur"></div>
+  </div>
+  <div>
+    <span class="tag">Est. 2000s</span>
+    <h2 class="section-title" style="margin-top:0.75rem">Where Every Guest<br>Feels <em>at Home</em></h2>
+    <div class="divider"></div>
+    <p style="font-size:0.9rem;color:var(--stone);line-height:1.95;margin:1.25rem 0;font-weight:300">Shrestha Hotel & Restaurant began with a simple kitchen and a heartfelt vision — to share the flavours and warmth of Bandipur with travellers from around the world. What started as a beloved local restaurant gradually grew into a full family guesthouse over two decades.</p>
+    <p style="font-size:0.9rem;color:var(--stone);line-height:1.95;margin:1.25rem 0;font-weight:300">Located on Tindhara Road in the heart of the old bazaar, our property has been a meeting point for travellers — backpackers, families, honeymooners and trekkers — all drawn to Bandipur's unique charm and Nepal's authentic culture.</p>
+    <p style="font-size:0.9rem;color:var(--stone);line-height:1.95;margin:1.25rem 0;font-weight:300">We are a <strong style="color:var(--charcoal);font-weight:500">family-run hotel</strong> in every sense — the same family that cooks your breakfast is the same one that makes your bed and walks you to the viewpoint. That personal touch is something no large hotel chain can replicate.</p>
+    <a href="contact.html" class="btn btn-primary" style="margin-top:1.5rem">Book Your Stay</a>
+  </div>
+</div></div></section>
+
+<section class="values-sec"><div class="container">
+  <div style="text-align:center"><span class="tag">Our Values</span><h2 class="section-title" style="margin-top:0.75rem">What We <em>Stand For</em></h2></div>
+  <div class="values-grid">
+    <div class="value-card"><div class="value-icon">❤️</div><div class="value-title">Genuine Hospitality</div><div class="value-desc">We treat every guest as a member of our family. Your comfort and happiness is our only priority.</div></div>
+    <div class="value-card"><div class="value-icon">🌿</div><div class="value-title">Local & Authentic</div><div class="value-desc">Our food uses locally sourced ingredients. Our décor reflects Newari heritage. Everything here is genuine.</div></div>
+    <div class="value-card"><div class="value-icon">🏔️</div><div class="value-title">Love for Bandipur</div><div class="value-desc">We are proud Bandipur locals. We share our love for this town with every traveller who comes through our doors.</div></div>
+  </div>
+</div></section>
+
+<section class="bandipur-sec"><div class="bandipur-bg"><img class="toned-hero" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=85" alt="Bandipur Nepal landscape"></div>
+<div class="container"><div class="bandipur-inner">
+  <div>
+    <span class="tag" style="color:var(--gold-light)">About Bandipur</span>
+    <h2 class="section-title" style="color:#fff;margin-top:0.75rem">Discover<br><em style="color:var(--gold-light)">Bandipur</em></h2>
+    <div class="divider"></div>
+    <p style="font-size:0.9rem;color:rgba(255,255,255,0.62);line-height:1.9;margin:1.25rem 0;font-weight:300">Bandipur is a beautifully preserved Newari hilltop town in the Tanahun district of Nepal, at an altitude of 1,030 metres. The car-free pedestrian bazaar, ancient temples, breathtaking Himalayan views and warm community make it one of Nepal's most special destinations.</p>
+    <a href="contact.html" class="btn" style="background:var(--gold);color:#fff;margin-top:1rem">Plan Your Visit</a>
+  </div>
+  <div class="bandipur-facts">
+    <div class="fact"><div class="fact-num">1,030m</div><div class="fact-label">Altitude</div></div>
+    <div class="fact"><div class="fact-num">73km</div><div class="fact-label">From Pokhara</div></div>
+    <div class="fact"><div class="fact-num">150km</div><div class="fact-label">From Kathmandu</div></div>
+    <div class="fact"><div class="fact-num">8+</div><div class="fact-label">Nearby Temples</div></div>
+  </div>
+</div></div></section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <div class="nav-logo-main" style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:#fff">Shrestha Hotel</div>
+        <div class="nav-logo-sub" style="font-size:0.55rem;color:rgba(255,255,255,0.3);letter-spacing:0.2em;margin-top:4px;text-transform:uppercase">& Restaurant · Bandipur, Nepal</div>
+        <p style="font-size:0.78rem;color:rgba(255,255,255,0.4);line-height:1.8;margin-top:1.25rem;font-weight:300">A family-run hotel in the heart of Bandipur's Newari heritage town. Welcoming guests with warmth for over two decades.</p>
+      </div>
+      <div>
+        <div class="footer-heading">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="dining.html">Dining</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact & Book</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Contact</div>
+        <div class="footer-contact-item">📍 Tindhara Road, Bandipur, Tanahun, Nepal</div>
+        <div class="footer-contact-item">📞 +977 65 520135</div>
+        <div class="footer-contact-item">🌐 shresthahotel.com.np</div>
+        <div class="footer-contact-item">📘 Shrestha Hotel Bandipur</div>
+      </div>
+      <div>
+        <div class="footer-heading">Hotel Info</div>
+        <ul class="footer-links">
+          <li><a href="#">Check-in: 12:30 PM</a></li>
+          <li><a href="#">Check-out: 12:00 noon</a></li>
+          <li><a href="#">Front desk: 6AM – 9PM</a></li>
+          <li><a href="#">Free Breakfast Included</a></li>
+          <li><a href="#">Non-smoking Property</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 Shrestha Hotel & Restaurant, Bandipur. All rights reserved.</div>
+      <div class="footer-tagline">Stay. Relax. Explore Bandipur.</div>
+    </div>
+  </div>
+</footer>
+<script>
+const nav=document.getElementById('navbar');
+window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',window.scrollY>60));
+</script>
+</body></html>
